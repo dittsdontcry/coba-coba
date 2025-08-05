@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #ffffff;
+}
+
+
+nav {
+    background-color: #0069e1;
+    color: #ffffff;
+    padding: 10px 0;
+}
+
+nav .wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav .menu ul {
+    list-style: none;
+    display: flex;
+}
+
+nav .menu ul li {
+    margin: 0 15px;
+}
+
+nav .menu ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav .menu ul li a:hover,
+nav .menu ul li a.tbl-biru {
+    background-color: #0056b3;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+section img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+section .kolom h2 {
+    margin: 20px 0;
+    font-size: 28px;
+    color: #333;
+}
+
+section .kolom p {
+    font-size: 18px;
+    color: #000000;
+    margin: 10px 0;
+}
+
+#Jurusan {
+    background-color: #fff;
+    padding: 40px 20px;
+}
+
+.tengah {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.tutot-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.kartu-tutor {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.kartu-tutor img {
+    max-width: 80%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.kartu-tutor p {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #333;
+}
+
+.contact {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+}
+
+.footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    width: 45%;
+    margin-bottom: 20px;
+}
+
+.footer-section h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: #fff;
+}
+
+.footer-section p {
+    font-size: 16px;
+    color: #ccc;
+}
+
+@media (max-width: 768px) {
+    .nav .wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav .menu ul {
+        flex-direction: column;
+        padding: 10px 0;
+    }
+
+    nav .menu ul li {
+        margin: 5px 0;
+    }
+
+    .tutot-list {
+        flex-direction: column;
+    }
+
+    .kartu-tutor {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-section {
+        width: 100%;
+    }
+}

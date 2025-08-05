@@ -1,0 +1,550 @@
+:root {
+    --blue: #2C2546;
+    --dark-blue: #1B1535;
+    --green: #00EB09;
+    --white: #fff;
+}
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style-type: none;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body{
+    background-color: var(--dark-blue) ;
+    color: var(--white);
+}
+
+header{
+    text-align: center;
+    background-color: var(--blue);
+    position: fixed;
+    width:100%;
+    font-weight: bold;
+    padding: 2%;
+    top: 0;
+
+}
+
+
+.header {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background-color: var(--blue); /* Change as needed */
+}
+
+.title {
+    font-size: 1.5em; /* Adjust size */
+    margin-right: 20px; /* Spacing */
+}
+
+.input-search {
+    padding: 5px;
+    font-size: 1em; /* Adjust size */
+    margin-right: 10px; /* Spacing */
+}
+
+.input-submit {
+    padding: 5px 10px;
+    font-size: 1em; /* Adjust size */
+    margin-right: 20px; /* Spacing */
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-list li {
+    margin-left: 15px; /* Spacing between items */
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: #ffffff; /* Change as needed */
+}
+
+
+.title{
+    color: var(--green);
+    border-bottom: 1px solid var(--white);
+    font-size: 15pt ;
+}
+
+
+.input-search{
+    width:  30%;
+    border: none;
+    border-radius: 0 0 0 10px;
+    padding: 2px;
+
+}
+
+.input-submit{
+    margin-left: -5px;
+    border: none;
+    border-radius: 0 20px 0 0 ;
+    padding: 2px;
+    background-color: var(--green);
+    color: var(--blue);
+    width: 5%;
+}
+
+nav{
+    margin-top: 15px;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+
+}
+
+nav ul li a{
+    color: var(--white) ;
+}
+
+nav ul li a:hover{
+   border-bottom: 1px solid var(--green);
+}
+
+.slide-wrapper{
+    position: relative;
+    max-width: 1200px;margin-top: 10rem;
+}
+
+.slider{
+    display:flex;
+    aspect-ratio: 35/ 9;
+    overflow-x:auto ;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    box-shadow: 0 1.5em 3rem -0.75rem hsla(0, 0%,0%,0.25);
+    margin-top: 5rem;
+    
+}
+
+.slider-naz{
+    flex: 1 0 200%;
+    scroll-snap-align: start;
+    object-fit: cover;
+}
+
+
+
+.slider-nav{
+    display:flex;
+    column-gap: 1rem;
+    position: absolute;
+    bottom: 0rem;
+    left: 50%;
+    transform: translateX(50%);
+    z-index: 1;
+}
+
+.slider-nav a {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 90%;
+    background-color: #fff;
+    opacity: 0.75;
+    transition:opacity ease 250ms;
+}
+
+
+.slider-nav a:hover{
+    opacity: 1;
+}
+
+.overlay 
+{
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.7);
+  transition: opacity 500ms;
+  visibility: hidden;
+  opacity: 0;
+}
+
+.overlay:target 
+{
+    visibility: visible;
+    opacity: 1;
+}
+
+.popup 
+{
+    margin: 70px auto;
+    padding: 20px;
+    background: var(--dark-blue);
+    border-radius: 5px;
+    width: 30%;
+    position: relative;
+    transition: all 5s ease-in-out;
+}
+  
+.popup h2 {
+    margin-top: 0;
+    color: var(--white);
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+.popup .close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    transition: all 200ms;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #333;
+}
+
+.popup .close:hover 
+{
+    color: #06D85F;
+}
+
+.content 
+{
+    max-height: 30%;
+    width: 50%;
+}
+
+.title-p
+{
+    margin-top: 5%;
+    margin-left: 60px ;
+
+}
+
+.populer
+{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    width: 90%;
+    margin-left: 5;
+    margin-right: 5%;
+}
+
+.populer img
+{
+    border-radius: 10px;
+}
+
+.harga
+{
+    color: var(--green);
+}
+
+.link a
+{
+    color:var(--white);
+}
+
+.link a:hover
+{
+    color:var(--green);
+}
+
+ .pesan
+ {
+    background-color: var(--green);
+    padding: 5%;
+    border-radius: 10px;
+ }
+
+ .pesan:hover
+ {
+    background-color: var(--white);
+ }
+
+.pesan img
+{
+    width: 10px ;
+}
+
+
+
+.overlay1
+{
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.7);
+  transition: opacity 500ms;
+  visibility: hidden;
+  opacity: 0;
+}
+
+.overlay1:target 
+{
+    visibility: visible;
+    opacity: 1;
+}
+
+.popup 
+{
+    margin: 70px auto;
+    padding: 20px;
+    background: var(--dark-blue);
+    border-radius: 5px;
+    width: 30%;
+    position: relative;
+    transition: all 5s ease-in-out;
+}
+  
+.popup h2 {
+    margin-top: 0;
+    color: var(--white);
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+.popup .close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    transition: all 200ms;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #333;
+}
+
+.popup .close:hover 
+{
+    color: #06D85F;
+}
+
+.content 
+{
+    max-height: 30%;
+    width: 50%;
+}
+
+.title-e
+{
+    margin-top: 5%;
+    margin-left: 60px ;
+
+}
+
+.entertaiment
+{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    width: 90%;
+    margin-left: 5;
+    margin-right: 5%;
+}
+
+.entertaiment img
+{
+    border-radius: 10px;
+}
+
+.harga
+{
+    color: var(--green);
+}
+
+.link a
+{
+    color:var(--white);
+}
+
+.link a:hover
+{
+    color:var(--green);
+}
+
+ .pesan
+ {
+    background-color: var(--green);
+    padding: 5%;
+    border-radius: 10px;
+ }
+
+ .pesan:hover
+ {
+    background-color: var(--white);
+ }
+
+.pesan img
+{
+    width: 10px ;
+}
+
+
+
+
+
+.destinasi {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+
+  }
+  .destinasi h2 {
+    font-size: 26px;
+    margin-bottom: 1rem;
+    width: 100%;
+  }
+  .destinasi-item {
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    margin: 0.5rem;
+    max-width: 330px;
+    margin-right: 8px;
+    margin-left: 18px;
+    padding: 1.1rem;
+    border-radius: 10px;
+    flex: 1;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  .destinasi-item:hover {
+    transform: scale(1.04);
+  }
+  
+  .destinasi-item img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+  .destinasi-item h3 {
+    font-size: 1.5rem;
+    margin: 0.5rem 0;
+  }
+  .destinasi-item p {
+    font-size: 1rem;
+    margin: 0.5rem 0;
+    color: #1B1535;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  .destinasi-item button {
+    background-color: var(--green);
+    color: var(--blue);
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+  .destinasi-item button:hover {
+    background-color: var(--dark-blue);
+    color: white;
+  }
+.tentang
+{
+    display: grid;
+    justify-content: center;
+    margin-top: 10%;
+    font-size: 15pt;
+}
+
+.card
+{
+    background-color: var(--blue);
+    padding: 5%;
+    border-radius: 10px;
+    box-shadow: 20px 20px black;
+}
+
+.card h1
+{
+    text-align: center;
+}
+
+html
+{
+    scroll-behavior: smooth;
+}
+
+
+footer
+{
+
+    display: grid;
+    justify-content: center;
+    background-color: var(--blue);
+    margin-top: 10%;
+    padding: 2%;
+}
+
+.sosmed img
+{
+    width: 50px;
+}
+
+
+#copyright
+{
+    text-align: center;
+    padding: 10px;
+}
+
+@media screen and (max-width:600px){
+
+    nav ul li a
+    {
+        font-size: 11pt;
+    }
+
+    .slider
+    {
+       display: none; 
+    }
+
+    .title-p
+    {
+        paddding-top: 6rem;
+        margin-left: 20px;
+    }
+
+    .populer
+    {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        font-size: 10pt;
+    } 
+
+    .link img
+    {
+        width: 80%;
+    }
+
+    .tentang
+    {
+        width: 90%;
+        padding-left: 2rem;
+    }
+
+    .sosmed
+    {
+        font-size: 10pt;
+        padding-left: 6rem;
+    }
+
+
+    .sosmed img
+    {
+        width: 10%;
+
+    }
+ }
